@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "500190164106",
+    "firebase_url": "https://routermaster-addf7-default-rtdb.firebaseio.com",
+    "project_id": "routermaster-addf7",
+    "storage_bucket": "routermaster-addf7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500190164106:android:a1469cf9e420af19bee973",
+        "android_client_info": {
+          "package_name": "com.example.routemaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkaIAdquUPprpDfCnzzrGxXqCtI1owgGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
